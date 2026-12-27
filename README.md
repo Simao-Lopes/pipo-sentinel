@@ -2,9 +2,11 @@
 
 A screw-mounted ultrasonic head for a Keyestudio 4WD V2 moving bracket. The cable visor bolts to a compatible roof, **not** to the servo. The picture includes a reference robot shell; only the head and visor are in this kit.
 
-**[Download the complete kit](https://github.com/Simao-Lopes/pipo-sentinel/releases/download/v1.0/Pipo-Sentinel-v1.0.zip)** · [Illustrated PDF](Assembly.pdf) · [Offline web manual](https://github.com/Simao-Lopes/pipo-sentinel/releases/download/v1.0/Assembly.html) · [H2D project](https://github.com/Simao-Lopes/pipo-sentinel/releases/download/v1.0/Sentinel_H2D.3mf)
+**[Download the complete v1.0 kit](https://github.com/Simao-Lopes/pipo-sentinel/releases/download/v1.0/Pipo-Sentinel-v1.0.zip)** · [PDF](Assembly.pdf) · [Offline HTML](https://github.com/Simao-Lopes/pipo-sentinel/releases/download/v1.0/Assembly.html) · [Assembly animation](https://github.com/Simao-Lopes/pipo-sentinel/releases/download/v1.0/Assembly.mp4) · [Exploded view](Images/Exploded-1.png) · [H2D project](Sentinel_H2D.3mf)
 
 ![Pipó Sentinel assembled geometry](Preview.png)
+
+[Parts gallery](Images/Parts/) · [MakerWorld listing text](MakerWorld/Description.txt) · [Description + manual](MakerWorld/Pipo-Sentinel-Description-and-Manual.pdf)
 
 ## Start here
 
@@ -41,4 +43,8 @@ Local X runs across the eyes, Y up, Z forward. The rear of the shield is Z = 0. 
 
 Unplug USB and remove both cells for assembly. Check free movement, cable slack, retention and sharp edges before use. Secure the chassis with the wheels clear for the first powered test. Adult supervision required; this is not a certified toy. Keep batteries and small parts away from children.
 
-Independent design by [Simao-Lopes](https://github.com/Simao-Lopes). Not affiliated with Keyestudio or Bambu Lab. No reuse licence has been granted. Contact the author for permission to adapt or redistribute.
+Independent design by [Simao-Lopes](https://github.com/Simao-Lopes). Not affiliated with Keyestudio or Bambu Lab.
+
+## CC0 1.0
+
+The original Pipó design, CAD, meshes, instructions, code and renders are dedicated to the public domain under CC0 1.0 Universal. Copy, share, remix and sell them. Credit is appreciated, never required. This covers only the creator’s rights, not third-party marks, software or vendor profiles. See [LICENSE](LICENSE).

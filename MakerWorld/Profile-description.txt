@@ -1,0 +1,9 @@
+Bambu Lab H2D · 0.4 mm nozzle · textured PEI · Generic PLA · 0.20 mm. Estimated 35 g · 1 h 20 min. One colour per plate, no supports or prime tower. Select each physical spool before printing. Check the selected spool in Preview. Normal startup purge still applies.
+
+1. Graphite: fit gauge, bush and mounting jaws
+2. Graphite: visor, shield, tray and spacer
+3. Yellow: brow
+
+Check a 45 × 21 × 1.5 mm board with Ø16 mm cans, 26 mm pitch and 12 mm projection. The bracket needs two 3 mm ears with a 30 mm gap, a transverse Ø7 hole and an opposite outward pin about Ø5. The jaw axis is 15 mm behind the face and 19.5 mm above the eye centres. Print the first plate before cutting ties. The optional fixed visor requires a roof with 88 mm mounting centres and the matching profile.
+
+See Assembly.pdf for the assembly sequence and hardware list.

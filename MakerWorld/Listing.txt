@@ -1,0 +1,26 @@
+Pipó Sentinel | Ultrasonic sensor mount for Keyestudio 4WD V2
+
+A screw-mounted ultrasonic head for a Keyestudio 4WD V2 moving bracket. The cable visor bolts to a compatible roof, not to the servo. The two jaws replace the zip ties. The head moves with the servo while the optional visor stays fixed. The sensor, servo, bracket and roof are not included.
+
+ASSEMBLY MANUAL
+Download the attached Assembly.pdf before you start. It includes 15 illustrated steps, four exploded views and detailed workshop notes. The complete project, editable OpenSCAD source and offline guide are available at https://github.com/Simao-Lopes/pipo-sentinel
+
+CHECK THE FIT
+Check a 45 × 21 × 1.5 mm board with Ø16 mm cans, 26 mm pitch and 12 mm projection. The bracket needs two 3 mm ears with a 30 mm gap, a transverse Ø7 hole and an opposite outward pin about Ø5. The jaw axis is 15 mm behind the face and 19.5 mm above the eye centres. Print the first plate before cutting ties. The optional fixed visor requires a roof with 88 mm mounting centres and the matching profile.
+
+PRINT SETTINGS AND PLATE ORDER
+Bambu Lab H2D · 0.4 mm nozzle · textured PEI · Generic PLA · 0.20 mm. Estimated 35 g · 1 h 20 min. One colour per plate, no supports or prime tower. Select each physical spool before printing. Check the selected spool in Preview. Normal startup purge still applies.
+1. Graphite: fit gauge, bush and mounting jaws
+2. Graphite: visor, shield, tray and spacer
+3. Yellow: brow
+
+HARDWARE
+Two M3 × 10 for the board, four M3 × 12 for the crest, one M3 × 16 with a thin washer and low locknut, plus two M3 × 12 for the optional visor. Use button heads and an M3 × 0.5 hand tap. No adhesive. The two 4 mm retainers differ: the relieved tray takes threads; the spacer does not.
+
+BEFORE ASSEMBLY
+Unplug USB and remove both cells for assembly. Check free movement, cable slack, retention and sharp edges before use. Secure the chassis with the wheels clear for the first powered test. Adult supervision required; this is not a certified toy. Keep batteries and small parts away from children.
+
+REUSE
+The original Pipó design, CAD, meshes, instructions, code and renders are dedicated to the public domain under CC0 1.0 Universal. Copy, share, remix and sell them. Credit is appreciated, never required. This covers only the creator’s rights, not third-party marks, software or vendor profiles.
+
+Tags: keyestudio, 4WD, robotics, ultrasonic, servo mount
